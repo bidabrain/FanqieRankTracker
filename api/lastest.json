@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "prev_date": "2026-12-02",
+  "date": "2026-12-04",
+  "prev_date": "2026-12-03",
   "types": [
     {
       "type": "all",
@@ -12,7 +12,7 @@
       "type": "古风世情",
       "channel": "female",
       "url": "api/lastest/%E5%8F%A4%E9%A3%8E%E4%B8%96%E6%83%85.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "科幻末世",
@@ -162,7 +162,7 @@
       "type": "战神赘婿",
       "channel": "male",
       "url": "api/lastest/male_%E6%88%98%E7%A5%9E%E8%B5%98%E5%A9%BF.json",
-      "book_count": 19
+      "book_count": 20
     },
     {
       "type": "都市种田",
