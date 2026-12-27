@@ -1,81 +1,50 @@
 {
   "type": "男频衍生",
   "channel": "male",
-  "date": "2026-12-26",
-  "prev_date": "2026-12-17",
+  "date": "2026-12-27",
+  "prev_date": "2026-12-26",
   "category": {
     "name": "男频衍生",
     "trend": {
-      "new_count": 14,
-      "dropped_count": 14,
-      "new_books": [
-        "四合院：抗美回来，入职派出所",
-        "四合院：从接任李云龙职务开始",
-        "影视：从狂飙开始体验人生！",
-        "港综：我洪兴大头，开局过档靓坤",
-        "四合院假工程师的我有AI搞发明"
-      ],
-      "dropped_books": [
-        {
-          "title": "名义：接任老刘，拷打沙瑞金",
-          "intro": "【名义+仕途+权谋】 两世为人，经济学脑子，四十年先知。 师兄说：汉东水深，稳住经济，别折腾。 章行知说：好，稳。 李达康还在做梦，祁同伟还在钻营，沙瑞金还在装高手，贺家国还在等赵达功电话。 没人知道"
-        },
-        {
-          "title": "港综：最强四九",
-          "intro": "他只是洪兴一名四九仔，却是执掌黑白的无冕之王。 他不抢地盘，不想上位。 他只是洪兴一个四九仔，却手下猛将如云，美女如雨。（没有小结巴，没有小犹太，没有港生） 没有A货，也没有走私，更不涉足内地生意。 "
-        },
-        {
-          "title": "名义：就我是普通人？",
-          "intro": "【名义】【汉东】【年代模拟】众生皆有光环，唯独他平平无奇。浪潮席卷而来，各方人物纷纷登场。身为普通人，他不奢望一步登天，只在风波之中站稳脚跟，静待时机，慢慢书写自己的故事。"
-        },
-        {
-          "title": "四合院：搬空北方战场后畅享人生",
-          "intro": "新作品出炉,大家可以前往番茄小说阅读我的作品哦,希望大家能够喜欢,你们的关注是我写作的动力,我会努力讲好每个故事!"
-        },
-        {
-          "title": "四合院：每日海克斯选择",
-          "intro": "【单女主】【轻戾气】 被大运送到1962年的四合院。 父亲刚刚病逝，家里还有母亲和妹妹。 接替父亲工位的李宣，怎在为生活发愁。 还好天降海克斯选择系统，每天可从三项选择中选择一项，选择物品来自诸天万界"
-        }
-      ],
+      "new_count": 0,
+      "dropped_count": 0,
+      "new_books": [],
+      "dropped_books": [],
       "top_risers": [
         {
-          "title": "综武：武功？我玩数值的！",
-          "change": "+9"
-        },
-        {
-          "title": "名义：天子门生，开局拒绝钟小艾",
-          "change": "+6"
-        },
-        {
-          "title": "名义：边疆归来，汉大系献上忠诚",
-          "change": "+5"
+          "title": "港综：收小弟就变强，我全员猛人",
+          "change": "+3"
         }
       ],
       "top_fallers": [
         {
-          "title": "名义：摘桃子？我赵瑞龙未尝不利",
-          "change": "-12"
+          "title": "四合院：送我下乡？众禽别想好过",
+          "change": "-1"
         },
         {
-          "title": "四合院之回到1949",
-          "change": "-6"
+          "title": "名义：摘桃子？我赵瑞龙未尝不利",
+          "change": "-1"
+        },
+        {
+          "title": "名义：汉东来了个搅屎棍",
+          "change": "-1"
         }
       ],
       "reads_growth": [
         {
-          "title": "综武：武功？我玩数值的！",
-          "growth": "+13.9万"
-        },
-        {
           "title": "名义：边疆归来，汉大系献上忠诚",
-          "growth": "+9.1万"
+          "growth": "+1000"
         },
         {
-          "title": "名义：天子门生，开局拒绝钟小艾",
-          "growth": "+8.4万"
+          "title": "名义：开局进步，我红的发紫！！",
+          "growth": "+1000"
+        },
+        {
+          "title": "四合院假工程师的我有AI搞发明",
+          "growth": "-4000"
         }
       ],
-      "summary": "新增14本上榜；14本掉出（《名义：接任老刘，拷打沙瑞金》、《港综：最强四九》、《名义：就我是普通人？》、《四合院：搬空北方战场后畅享人生》、《四合院：每日海克斯选择》）；《综武：武功？我玩数值的！》排名上升+9位；《综武：武功？我玩数值的！》阅读量+13.9万。"
+      "summary": "《港综：收小弟就变强，我全员猛人》排名上升+3位；《名义：边疆归来，汉大系献上忠诚》阅读量+1000。"
     },
     "books": [
       {
@@ -83,7 +52,7 @@
         "author": "炒鸡胸",
         "reads": "44.6万",
         "intro": "纯手打无ai！ 陈实很烦，就出门买个早餐居然碰上了失控的大运，还是两辆！ 双鬼拍门，无路可活！ 再次睁眼时已经来到了综武的世界，好在觉醒了加点系统，能在这个混乱的世界之中有自保之力。 自此之后，江湖之中多了一个奇怪的剑客，他的一招一式都没有什么章法，但就是能赢！ ps：境界最高大宗师，不会有什么陆地神仙，然后主角偏乐子人，中二。 多女，但不会太多。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocfd1042110cc13cc531655493a90a70c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=MeRwcQK9INvDlj00t5yWBsB18cE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocfd1042110cc13cc531655493a90a70c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=S69brC16kV8tZ%2BR6pupT4d4leBE%3D",
         "url": "https://fanqienovel.com/page/7683396181409418302"
       },
       {
@@ -91,15 +60,15 @@
         "author": "半路徒弟",
         "reads": "37.5万",
         "intro": "郭德山前世为刑警，一朝醒来坐上抗美援朝的火车进入半岛。 烽火连天，立功无数。 为家人，为发展，为事业，选择转业回家。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocb1fe436e625e06c114f2b973a57e572~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=yLu%2BIKkVYR0aLQ38nSWZ7opFnCI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocb1fe436e625e06c114f2b973a57e572~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=mWKKORAerSSmNzIFWO1OWbz6TZ4%3D",
         "url": "https://fanqienovel.com/page/7701431589879696409"
       },
       {
         "title": "名义：边疆归来，汉大系献上忠诚",
         "author": "疏朗",
-        "reads": "27.4万",
+        "reads": "27.5万",
         "intro": "综影视世界，20年前，李惟中汉大毕业受挫，负气远走，去了边疆，从最基层开始。离别之日，唯有高老师送行……20年后，李惟中经历罕见机缘，连续高升，如今空降汉东，接替老刘，可谓是“不为牛后、终成犀首”，而对于李惟中的回归，汉东各方进入了不眠之夜……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6a33cff09ca083a463cf5d5140fee429~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=fHIlEcWFuSKRzjsCeaATIlIiKV0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6a33cff09ca083a463cf5d5140fee429~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=SNdmX2RpKYSC6fpxGRan27d1bcA%3D",
         "url": "https://fanqienovel.com/page/7697975329716964414"
       },
       {
@@ -107,7 +76,7 @@
         "author": "手握十万",
         "reads": "25.5万",
         "intro": "架空历史。 1948年11月，三大战役我军势如破竹，彼时李云龙重伤住院，时任中野359旅旅长的陈振华紧急接替李云龙师长职务，陈振华在渡江、东南、南越战场上勇猛战敌，我军连连大捷，最终累计战功一路升至兵团级司令。 李云龙：陈振华这个王八羔子，趁老子住院抢了老子师长就算了，还他妈一直立大功，现在都能站老子头上拉屎了！ 李云龙：邢志国！给老子把陈振华叫出来！ 邢志国：老李，不是我说你，以前我是副师长你叫我邢志国我没看法，现在我是军长，你是师长，你还叫我大名，那我这个军长不是白当了？ 李云龙：造反了！全他娘的造反了！陈振华欺人太甚！！不把你小子毛拔了，难解我心头之恨！ 陈振华：李云龙！ 李云龙瞬间挺胸敬礼，大吼道：报告司令，三野C军二师师长李云龙向您报道！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oba2ba166a955591a7349d2006d06a366~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=iQLStJ8j5RB3fyYdsn13CL6XsxY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oba2ba166a955591a7349d2006d06a366~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=SIyvWyNFSf1qs%2FSqHYb1WjmZwI8%3D",
         "url": "https://fanqienovel.com/page/7718024442290375705"
       },
       {
@@ -115,7 +84,7 @@
         "author": "吃个猪不",
         "reads": "24.9万",
         "intro": "名义剧情提前一年开始，青年才俊沈明远被一纸调令，调到了汉东和沙瑞金搭班。 宦海上的事沈明远不想参与，他到汉东的任务只有一个，那就是搞经济！ 可当几大山头开始互掐，汉东发生地震。 面对经济大幅下滑的局面，沈明远怒了。 我沈明远只想搞经济。 谁不让我搞经济，我就搞谁！ 汉东本地的汉大帮、秘书帮、陈家、陆家。 外面的沙家、钟家…… 一个都跑不了！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o673658997d507b4bdb1b194049194083~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=tN%2F3r%2F6DNqwSO%2FzEdIq9RNobxoI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o673658997d507b4bdb1b194049194083~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=NrrHqtGnyha%2FgYMFmqY3oeOfjGk%3D",
         "url": "https://fanqienovel.com/page/7702710040133651480"
       },
       {
@@ -123,7 +92,7 @@
         "author": "一条被水淹死的鱼",
         "reads": "23.7万",
         "intro": "人生在世，吃喝二字！ 蹉跎了半辈子的林墨一朝获得系统！ 从此开始了他的放纵人生！ 狂飙，小城良方，少年派，玫瑰的故事，有风，你是我的荣耀………等等！ 现实中接触不到的美女，从今天开始，唾手可得了！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6d4f5c9c76f68455c7fa1883f3fcede8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=fkvI0wCOi21shREhpnUtE3GkzLU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6d4f5c9c76f68455c7fa1883f3fcede8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=jdPUOQpDeSLjMfhUEkySov1wwb4%3D",
         "url": "https://fanqienovel.com/page/7707245861826202686"
       },
       {
@@ -131,7 +100,7 @@
         "author": "合金杠头",
         "reads": "23.4万",
         "intro": "根据读者反馈，换个爽的赛道试试，其实我也写不了爽文，那些动不动就屎尿屁和断手断脚的，确实不太符合现实，咱们就搞个接地气的爽。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8174245efac4fa546a0d62c219b3fe71~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=AwZw5dlauIZVifJHbfsCwrrD%2F6w%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8174245efac4fa546a0d62c219b3fe71~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=4jERloTwGvJ712AX2zBwxlPfkvE%3D",
         "url": "https://fanqienovel.com/page/7709330788336012350"
       },
       {
@@ -139,15 +108,15 @@
         "author": "市井少年",
         "reads": "23.3万",
         "intro": "开局穿越古惑仔，还是大佬b手下的大冤种大头，改正归邪第一人！ 大佬b偏心陈浩南？ 无所谓，我直接转投靓坤！ 多年以后，当上洪兴龙头的坤哥表示： 我做的最正确的事，就是那年把大头挖到我的门下！ 走粉？那玩意有阿添的正行生意利润高吗？ 以前你叫我靓坤我不挑你，但是现在，你应该叫我李先生！ 杨添：没错，我是江湖大哥！同时，也是红星集团董事长，港岛杰出企业家，港岛知名慈善家！ 什么？有人敢抢我生意？ 坤哥，吹哨子摇旗！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc05d12246d67d7b60d2ab73822a32b84~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=bB4JGMSXF4op%2B8M%2FeVVx%2FWIkqGM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc05d12246d67d7b60d2ab73822a32b84~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=YOKmjTY%2BZ648t1pt8JhTITqmh98%3D",
         "url": "https://fanqienovel.com/page/7709541810493754393"
       },
       {
         "title": "四合院假工程师的我有AI搞发明",
         "author": "蟬一只",
-        "reads": "21.1万",
+        "reads": "20.7万",
         "intro": "26年一事无成的中年老登外卖员，被雷劈了，再次睁眼来到1959年，和一个同被雷劈中的归国高智商的超级学霸互换灵魂！好消息，这具身体刚年满18岁，坏消息，特么的是个身体柔弱的病秧子！ 更坏的消息，新身体的脑子被雷击清空了硬盘！ 他带着自己啥也不会的脑子入驻！ 不过也有好消息，他当时戴的AI智能眼镜，竟然融进他的脑子里，还被雷劈开了一个不大的空间。 坏消息是，AI眼镜没网络可联。 但还算好的消息是，AI有数据库可以收集数据！ 坏消息是单机版，得需要输入指令，AI负责推算，还需要消耗大量电能。这电能还只能是身体的生物电， 关键他这身体本就虚弱体质差。 最坏的消息，他竟然住进了95号大院这个禽兽窝！ 自此以后，伪学霸沈南竹为国家搞科学研发一次，就会大病一场，让高层担惊受怕一次，纷纷劝说让他多休息，他的每一次举动，都让高层高度重视！ 大院里的人招惹他，那就射他们家玻璃，没人敢惹他，心情不好也射他们家玻璃，心情好了，更得射他们家玻璃庆祝一下！明明知道就是他干的，可就是没有任何证据…… 自此95号大院每家每户，都会习惯性在家中常备多块玻璃，一个个整天顶着黑眼圈，流着大鼻涕，惹不起，真心惹不起啊……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3a34258c4b40a9615985ef4937d9f81c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=quQIglNS8oJOcu6tInyuF09PMQU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3a34258c4b40a9615985ef4937d9f81c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=n6Lqxt963YsTgcZmwc6%2FFlyAUoQ%3D",
         "url": "https://fanqienovel.com/page/7709531588064726041"
       },
       {
@@ -155,15 +124,15 @@
         "author": "不齐也行",
         "reads": "20.1万",
         "intro": "【斩神】+【神秘复苏】+【弥补遗憾】＋【轻松搞笑不发刀】 穿越到斩神世界，杨穗成了林七夜的精神病院病友，还觉醒了异能总部系统。 开局抽取【敲门诡的右臂】，只要吞噬神秘就能压制复苏，解锁各种灵异能力。 右手叩门，触发必死规则，将鬼面王化作一滩黑水； 展开猩红鬼域，颠倒时空，将古神教会困入无尽深渊； 睁开眉心鬼眼，红光叠加，将境外高天原诸神瞬间抹除！ 林七夜：“杨穗，你不是神明代理人吗？你神明呢？这满天飞舞的灵异是怎么回事？” 杨穗敲了敲自己的脑门，淡淡一笑：“emm...有没有一种可能，我其实是灵异的源头？”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5ca91cf014271da10da4c4e7004b8e10~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=d8XUJqgRR14DrAcGHjOqMC3lZcc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5ca91cf014271da10da4c4e7004b8e10~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=bFLDUwnMvuL4WhB38kPLIRQUjFU%3D",
         "url": "https://fanqienovel.com/page/7706082582458289176"
       },
       {
         "title": "名义：开局进步，我红的发紫！！",
         "author": "南山竹風",
-        "reads": "19.4万",
+        "reads": "19.5万",
         "intro": "新作品出炉，欢迎大家前往番茄小说阅读我的作品，希望大家能够喜欢，你们的关注是我写作的动力，我会努力讲好每个故事！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3f9e9fe06da5a0e1b5d4bd2d279e1d8f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=zKK6lOnUEorjq%2BJAiQVp%2F08z5BU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3f9e9fe06da5a0e1b5d4bd2d279e1d8f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=Z3VqqmuqmGVGGY9GWaac6mmCcT8%3D",
         "url": "https://fanqienovel.com/page/7641974967122283544"
       },
       {
@@ -171,15 +140,23 @@
         "author": "愚蠢的恐龙",
         "reads": "18.2万",
         "intro": "【综影世界，教父开局，血战太平洋，二战传奇，黄石农场，影子总统】 “我的生死兄弟有很多，有局长，有总统，也有你的上司，你确定要来查我吗？” 看着眼前一脸茫然的 FBI 调查员。 苏青露出一个淡然的笑容。 …… 穿越到教父世界的苏青，以为自己将会是柯里昂家的掌门人。 珍珠港事件爆发后，系统让他去参军。 这可是二战！ 随着系统奖励加深，加入海航的苏青在海里捞到过未来的总统。 在陆地上捡到过未来的将军。 在天上打下过零式战机， 跟着杜立特奇袭东京，轰炸日本本土。 他渐渐发现，当二战结束之后，他将成为美利坚最有权势的人之一。 蒙大拿州有他的牧场，内达华州有他的庄园，纽约是他的故乡，西海岸是他的地盘，好莱坞是他的游乐场。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o66cbfa1cbc4c3fee7925270493044be5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=h2I18InNmes6r8H7oYSRFzPebtM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o66cbfa1cbc4c3fee7925270493044be5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=AND8%2Bq5PNydgrbweJoqNi1s0Iio%3D",
         "url": "https://fanqienovel.com/page/7696839042192641048"
+      },
+      {
+        "title": "港综：收小弟就变强，我全员猛人",
+        "author": "花朵凛然绽放",
+        "reads": "18万",
+        "intro": "穿越港综，开局成为靓坤小弟，觉醒最强大哥系统。 收小弟就有奖励，小弟做事还有奖励！ 高晋打架，我变强！ 吉米赚钱，我暴富！ 小弟上位，我爆奖励！ 别人当大哥，天天担心小弟造反。 陆天明当大哥，天天嫌小弟不够争气！ “阿晋，打个东星五虎有什么好高兴的？” “吉米，才赚一个亿就想休息？” “阿祥，你什么时候给我混个龙头回来？” 从旺角四九仔，到洪兴龙头，再到只手遮天的香江大亨。 一路收小弟，一路爆奖励，一路人前显圣！ 有钱，有势，有美女，有兄弟！ 陆天明：“我小弟个个都是猛人，你拿什么跟我斗？” ……",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6596fad92bdcb621002ea49cf5be97b1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=usDJxnrU0IgZ2PfFseieszSWn3w%3D",
+        "url": "https://fanqienovel.com/page/7715048910170901529"
       },
       {
         "title": "四合院：送我下乡？众禽别想好过",
         "author": "湘鼎缘",
         "reads": "17.2万",
         "intro": "1968 年，京城四合院。 陆野一朝穿越，成为烈士遗孤。 可他还没站稳脚跟，就被易中海一伙人暗中上报，打算将他发配下乡，妄图霸占他父亲留下的工作名额与房产。 想让我独自去乡下吃苦？可以。 那贾家棒梗、阎解放、刘光天，便全部陪着我奔赴东北牛心屯！ 觉醒随身空间，活物存活即可扩充领地，收纳万物，繁育收集各类珍稀、濒危动植物。 汽笛长鸣，他与这群满腹算计的 “邻居” 登上同一列绿皮列车。 黑土地上开荒拓土，培育名贵药草，仓藏万物，一步步闯出属于自己的道路。 机缘巧合之下，四合院一众作奸犯科之人，竟也被发配到此地劳动改造。 昔日院里的冤家对头，再度狭路相逢。 后续纠葛冲突，就此拉开序幕！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o963afb2274f7b3430fd65296fc2098b4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=Exexu5frND7ZpAOIfJmhuGQ5Hzo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o963afb2274f7b3430fd65296fc2098b4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=2OYaVr6Ifd8%2F0wgr58hj8ES5pWc%3D",
         "url": "https://fanqienovel.com/page/7712503336733264921"
       },
       {
@@ -187,7 +164,7 @@
         "author": "写故事的小铁匠",
         "reads": "17万",
         "intro": "【分刚出正在涨】+【名义】+【花环】+【我主】+【影综】+【手搓】 穿越高中时期赵瑞龙，拾起了书本，埋头苦读。 这汉东，就真没有其他人什么事了。 二十年后。 沙瑞金如期空降汉东，拉拢钟家女婿侯亮平，准备收割摘桃。 赵瑞龙：汉东的发展，在诸位，在功臣，你不过是篡逆之辈！ 沙瑞金：尔等是想尝尝，吾反贪之剑是否锋利？ 赵瑞龙：吾剑也未尝不利！ 李达康：人，怎么可以有种到这种程度？ 高育良：他竟然比我还勇！ 田国富：我该监督谁？沙瑞金，还是赵瑞龙？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa08589726af0b93b409f46bf5a9f96bc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=%2F05%2B82owJgKOteUTeCrWaWuAN2s%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa08589726af0b93b409f46bf5a9f96bc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=qQ8jhr7evHaj5wRjZlIpeCgOmXM%3D",
         "url": "https://fanqienovel.com/page/7706540903548079166"
       },
       {
@@ -195,23 +172,15 @@
         "author": "爱吃猪腰子汤",
         "reads": "16.8万",
         "intro": "42岁的姜天寿在沙瑞金调任之前就空降吕州。 手握剧本与未来发展路径，在吕州搞得风生水起。 同时靠着老一辈打法，将沙瑞金、田国富等人气得七窍生烟......",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o49a193fd3cdd62a4a0b59a8a3df9e0ef~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=yEo9jMWuJMVO8GMNUlWoCUIncfw%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o49a193fd3cdd62a4a0b59a8a3df9e0ef~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=S294DjQ0IEhil4fTfjovlP9TNrE%3D",
         "url": "https://fanqienovel.com/page/7706220954472434712"
-      },
-      {
-        "title": "港综：收小弟就变强，我全员猛人",
-        "author": "花朵凛然绽放",
-        "reads": "18万",
-        "intro": "穿越港综，开局成为靓坤小弟，觉醒最强大哥系统。 收小弟就有奖励，小弟做事还有奖励！ 高晋打架，我变强！ 吉米赚钱，我暴富！ 小弟上位，我爆奖励！ 别人当大哥，天天担心小弟造反。 陆天明当大哥，天天嫌小弟不够争气！ “阿晋，打个东星五虎有什么好高兴的？” “吉米，才赚一个亿就想休息？” “阿祥，你什么时候给我混个龙头回来？” 从旺角四九仔，到洪兴龙头，再到只手遮天的香江大亨。 一路收小弟，一路爆奖励，一路人前显圣！ 有钱，有势，有美女，有兄弟！ 陆天明：“我小弟个个都是猛人，你拿什么跟我斗？” ……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6596fad92bdcb621002ea49cf5be97b1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=mbLLpTY8u2UIwE5jqHLD47qQgOI%3D",
-        "url": "https://fanqienovel.com/page/7715048910170901529"
       },
       {
         "title": "名义：只搞钱不站队，汉东全慌了",
         "author": "喵喵仙女教主",
         "reads": "15.1万",
         "intro": "【名义同人+清醒嘴替+全员拿捏+无脑爽绝缘+极限拱火】 嫌我是山村农家子弟，让我入赘钟家？ 周安十年前果断拒绝钟小艾，独自扎进一线。 十年后，汉东陷入转型阵痛与派系倾轧，周安临危受命空降。 这一回，汉东不再靠嘴皮子变，而是谁能把百姓饭碗端稳，谁能把GDP干上去，谁才配坐在这张桌子上……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4446f799e88e3c03658610e7bacd57f7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=tXPx%2BNYQI3xvJUi3nAwtteqp%2FrQ%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4446f799e88e3c03658610e7bacd57f7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=fUEw7T7GuaoLfyPuPM4hKsjJUa8%3D",
         "url": "https://fanqienovel.com/page/7715090441707719705"
       },
       {
@@ -219,7 +188,7 @@
         "author": "爱咋地咋滴吧",
         "reads": "14.8万",
         "intro": "1958年冬，林太常一睁眼，竟穿进了禽满四合院。 　　哥哥林太平横死，尸骨未寒，嫂子柳如烟正被易中海、刘海中、阎埠贵联手算计丧葬费，贾张氏薅头发搜身，傻柱一扁担把他这个“小叔子”当场放倒。 　　再睁眼，养老系统激活...... 　　多个家人多块宝，系统帮你来养老！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0d7fdecbda08fd50b814f16cfdc33525~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=1pCwaUb7ckidFVKVLoZf0mBOCW4%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0d7fdecbda08fd50b814f16cfdc33525~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=3AdIaoYEHF%2BRdAHGaM%2BHG4UqU1U%3D",
         "url": "https://fanqienovel.com/page/7709778638412975128"
       },
       {
@@ -227,7 +196,7 @@
         "author": "大派星",
         "reads": "14.4万",
         "intro": "【无女主，升级流，独狼】陈砚肉身穿越新星，落地黑户，啥都没有，唯一值钱的是身上的器官。 刚来三天就被人盯上器官堵在胡同，陈砚丝毫不慌，金手指...启动！ ...... 【无限背包】，放入背包的物品自动变为无限！ 连游戏机制【职业面板】和【诸天副本】也随之而来。 副本完全随机，但第二次进入后副本世界永久保留，随时穿越随时回归！ 第一个副本...笑傲江湖。 植入身份：福威镖局伙计，开局看着林少镖头杀了余人彦...为了在青城派手中活下来，陈砚为了活下去不得不做出选择...公开辟邪剑谱！ ...... 职业面板显示自身属性和经验条，可根据条件完成职业就职、进阶、融合。 【武者学徒】→【古武者】→多职业融合→【武道人仙】！！！！！... 【道士】、【杀手】、【忍者】.... 无限背包：无限栏位，并且放入背包的物品自动变为无限，物品太多？！提供置顶功能！！ 放入【金条（1）】→【金条（∞）】！ 放入【.....】 放入【九转金丹（1）】→【九转金丹（∞）】",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa60b37ff89e00ec184a228faac17e52b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=Zp3iZtZisDBxRbyJLBJ8OMJGuRA%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa60b37ff89e00ec184a228faac17e52b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=ggwPwL4ILKYWjoXT89%2FpLDsIYqs%3D",
         "url": "https://fanqienovel.com/page/7710209219454061593"
       },
       {
@@ -235,7 +204,7 @@
         "author": "我欲乘风归去08",
         "reads": "14.3万",
         "intro": "讲好一个故事，清清爽爽，让读者不糟心，我觉得有写头。 穿越四合院，成了傻柱的表弟。 他最初的心愿很简单：亲眼看一看开国大典。 谁料时代浪潮裹挟向前，从北平胡同，走向万里邦交。 京尘起于小院，前路奔赴万里。 看一个小院少年，走出独属于他的外交春秋。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc858043810012f938c3d72ae47873e6c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=yBx5awgzD3XzCFpviwFyRZKOC2U%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc858043810012f938c3d72ae47873e6c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=O3QTBD5bOrWWaZv3q9xF%2BlOtEZI%3D",
         "url": "https://fanqienovel.com/page/7708049822263036952"
       }
     ],
@@ -245,76 +214,45 @@
     {
       "name": "男频衍生",
       "trend": {
-        "new_count": 14,
-        "dropped_count": 14,
-        "new_books": [
-          "四合院：抗美回来，入职派出所",
-          "四合院：从接任李云龙职务开始",
-          "影视：从狂飙开始体验人生！",
-          "港综：我洪兴大头，开局过档靓坤",
-          "四合院假工程师的我有AI搞发明"
-        ],
-        "dropped_books": [
-          {
-            "title": "名义：接任老刘，拷打沙瑞金",
-            "intro": "【名义+仕途+权谋】 两世为人，经济学脑子，四十年先知。 师兄说：汉东水深，稳住经济，别折腾。 章行知说：好，稳。 李达康还在做梦，祁同伟还在钻营，沙瑞金还在装高手，贺家国还在等赵达功电话。 没人知道"
-          },
-          {
-            "title": "港综：最强四九",
-            "intro": "他只是洪兴一名四九仔，却是执掌黑白的无冕之王。 他不抢地盘，不想上位。 他只是洪兴一个四九仔，却手下猛将如云，美女如雨。（没有小结巴，没有小犹太，没有港生） 没有A货，也没有走私，更不涉足内地生意。 "
-          },
-          {
-            "title": "名义：就我是普通人？",
-            "intro": "【名义】【汉东】【年代模拟】众生皆有光环，唯独他平平无奇。浪潮席卷而来，各方人物纷纷登场。身为普通人，他不奢望一步登天，只在风波之中站稳脚跟，静待时机，慢慢书写自己的故事。"
-          },
-          {
-            "title": "四合院：搬空北方战场后畅享人生",
-            "intro": "新作品出炉,大家可以前往番茄小说阅读我的作品哦,希望大家能够喜欢,你们的关注是我写作的动力,我会努力讲好每个故事!"
-          },
-          {
-            "title": "四合院：每日海克斯选择",
-            "intro": "【单女主】【轻戾气】 被大运送到1962年的四合院。 父亲刚刚病逝，家里还有母亲和妹妹。 接替父亲工位的李宣，怎在为生活发愁。 还好天降海克斯选择系统，每天可从三项选择中选择一项，选择物品来自诸天万界"
-          }
-        ],
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
         "top_risers": [
           {
-            "title": "综武：武功？我玩数值的！",
-            "change": "+9"
-          },
-          {
-            "title": "名义：天子门生，开局拒绝钟小艾",
-            "change": "+6"
-          },
-          {
-            "title": "名义：边疆归来，汉大系献上忠诚",
-            "change": "+5"
+            "title": "港综：收小弟就变强，我全员猛人",
+            "change": "+3"
           }
         ],
         "top_fallers": [
           {
-            "title": "名义：摘桃子？我赵瑞龙未尝不利",
-            "change": "-12"
+            "title": "四合院：送我下乡？众禽别想好过",
+            "change": "-1"
           },
           {
-            "title": "四合院之回到1949",
-            "change": "-6"
+            "title": "名义：摘桃子？我赵瑞龙未尝不利",
+            "change": "-1"
+          },
+          {
+            "title": "名义：汉东来了个搅屎棍",
+            "change": "-1"
           }
         ],
         "reads_growth": [
           {
-            "title": "综武：武功？我玩数值的！",
-            "growth": "+13.9万"
-          },
-          {
             "title": "名义：边疆归来，汉大系献上忠诚",
-            "growth": "+9.1万"
+            "growth": "+1000"
           },
           {
-            "title": "名义：天子门生，开局拒绝钟小艾",
-            "growth": "+8.4万"
+            "title": "名义：开局进步，我红的发紫！！",
+            "growth": "+1000"
+          },
+          {
+            "title": "四合院假工程师的我有AI搞发明",
+            "growth": "-4000"
           }
         ],
-        "summary": "新增14本上榜；14本掉出（《名义：接任老刘，拷打沙瑞金》、《港综：最强四九》、《名义：就我是普通人？》、《四合院：搬空北方战场后畅享人生》、《四合院：每日海克斯选择》）；《综武：武功？我玩数值的！》排名上升+9位；《综武：武功？我玩数值的！》阅读量+13.9万。"
+        "summary": "《港综：收小弟就变强，我全员猛人》排名上升+3位；《名义：边疆归来，汉大系献上忠诚》阅读量+1000。"
       },
       "books": [
         {
@@ -322,7 +260,7 @@
           "author": "炒鸡胸",
           "reads": "44.6万",
           "intro": "纯手打无ai！ 陈实很烦，就出门买个早餐居然碰上了失控的大运，还是两辆！ 双鬼拍门，无路可活！ 再次睁眼时已经来到了综武的世界，好在觉醒了加点系统，能在这个混乱的世界之中有自保之力。 自此之后，江湖之中多了一个奇怪的剑客，他的一招一式都没有什么章法，但就是能赢！ ps：境界最高大宗师，不会有什么陆地神仙，然后主角偏乐子人，中二。 多女，但不会太多。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocfd1042110cc13cc531655493a90a70c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=MeRwcQK9INvDlj00t5yWBsB18cE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocfd1042110cc13cc531655493a90a70c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=S69brC16kV8tZ%2BR6pupT4d4leBE%3D",
           "url": "https://fanqienovel.com/page/7683396181409418302"
         },
         {
@@ -330,15 +268,15 @@
           "author": "半路徒弟",
           "reads": "37.5万",
           "intro": "郭德山前世为刑警，一朝醒来坐上抗美援朝的火车进入半岛。 烽火连天，立功无数。 为家人，为发展，为事业，选择转业回家。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocb1fe436e625e06c114f2b973a57e572~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=yLu%2BIKkVYR0aLQ38nSWZ7opFnCI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocb1fe436e625e06c114f2b973a57e572~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=mWKKORAerSSmNzIFWO1OWbz6TZ4%3D",
           "url": "https://fanqienovel.com/page/7701431589879696409"
         },
         {
           "title": "名义：边疆归来，汉大系献上忠诚",
           "author": "疏朗",
-          "reads": "27.4万",
+          "reads": "27.5万",
           "intro": "综影视世界，20年前，李惟中汉大毕业受挫，负气远走，去了边疆，从最基层开始。离别之日，唯有高老师送行……20年后，李惟中经历罕见机缘，连续高升，如今空降汉东，接替老刘，可谓是“不为牛后、终成犀首”，而对于李惟中的回归，汉东各方进入了不眠之夜……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6a33cff09ca083a463cf5d5140fee429~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=fHIlEcWFuSKRzjsCeaATIlIiKV0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6a33cff09ca083a463cf5d5140fee429~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=SNdmX2RpKYSC6fpxGRan27d1bcA%3D",
           "url": "https://fanqienovel.com/page/7697975329716964414"
         },
         {
@@ -346,7 +284,7 @@
           "author": "手握十万",
           "reads": "25.5万",
           "intro": "架空历史。 1948年11月，三大战役我军势如破竹，彼时李云龙重伤住院，时任中野359旅旅长的陈振华紧急接替李云龙师长职务，陈振华在渡江、东南、南越战场上勇猛战敌，我军连连大捷，最终累计战功一路升至兵团级司令。 李云龙：陈振华这个王八羔子，趁老子住院抢了老子师长就算了，还他妈一直立大功，现在都能站老子头上拉屎了！ 李云龙：邢志国！给老子把陈振华叫出来！ 邢志国：老李，不是我说你，以前我是副师长你叫我邢志国我没看法，现在我是军长，你是师长，你还叫我大名，那我这个军长不是白当了？ 李云龙：造反了！全他娘的造反了！陈振华欺人太甚！！不把你小子毛拔了，难解我心头之恨！ 陈振华：李云龙！ 李云龙瞬间挺胸敬礼，大吼道：报告司令，三野C军二师师长李云龙向您报道！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oba2ba166a955591a7349d2006d06a366~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=iQLStJ8j5RB3fyYdsn13CL6XsxY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oba2ba166a955591a7349d2006d06a366~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=SIyvWyNFSf1qs%2FSqHYb1WjmZwI8%3D",
           "url": "https://fanqienovel.com/page/7718024442290375705"
         },
         {
@@ -354,7 +292,7 @@
           "author": "吃个猪不",
           "reads": "24.9万",
           "intro": "名义剧情提前一年开始，青年才俊沈明远被一纸调令，调到了汉东和沙瑞金搭班。 宦海上的事沈明远不想参与，他到汉东的任务只有一个，那就是搞经济！ 可当几大山头开始互掐，汉东发生地震。 面对经济大幅下滑的局面，沈明远怒了。 我沈明远只想搞经济。 谁不让我搞经济，我就搞谁！ 汉东本地的汉大帮、秘书帮、陈家、陆家。 外面的沙家、钟家…… 一个都跑不了！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o673658997d507b4bdb1b194049194083~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=tN%2F3r%2F6DNqwSO%2FzEdIq9RNobxoI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o673658997d507b4bdb1b194049194083~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=NrrHqtGnyha%2FgYMFmqY3oeOfjGk%3D",
           "url": "https://fanqienovel.com/page/7702710040133651480"
         },
         {
@@ -362,7 +300,7 @@
           "author": "一条被水淹死的鱼",
           "reads": "23.7万",
           "intro": "人生在世，吃喝二字！ 蹉跎了半辈子的林墨一朝获得系统！ 从此开始了他的放纵人生！ 狂飙，小城良方，少年派，玫瑰的故事，有风，你是我的荣耀………等等！ 现实中接触不到的美女，从今天开始，唾手可得了！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6d4f5c9c76f68455c7fa1883f3fcede8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=fkvI0wCOi21shREhpnUtE3GkzLU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6d4f5c9c76f68455c7fa1883f3fcede8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=jdPUOQpDeSLjMfhUEkySov1wwb4%3D",
           "url": "https://fanqienovel.com/page/7707245861826202686"
         },
         {
@@ -370,7 +308,7 @@
           "author": "合金杠头",
           "reads": "23.4万",
           "intro": "根据读者反馈，换个爽的赛道试试，其实我也写不了爽文，那些动不动就屎尿屁和断手断脚的，确实不太符合现实，咱们就搞个接地气的爽。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8174245efac4fa546a0d62c219b3fe71~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=AwZw5dlauIZVifJHbfsCwrrD%2F6w%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8174245efac4fa546a0d62c219b3fe71~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=4jERloTwGvJ712AX2zBwxlPfkvE%3D",
           "url": "https://fanqienovel.com/page/7709330788336012350"
         },
         {
@@ -378,15 +316,15 @@
           "author": "市井少年",
           "reads": "23.3万",
           "intro": "开局穿越古惑仔，还是大佬b手下的大冤种大头，改正归邪第一人！ 大佬b偏心陈浩南？ 无所谓，我直接转投靓坤！ 多年以后，当上洪兴龙头的坤哥表示： 我做的最正确的事，就是那年把大头挖到我的门下！ 走粉？那玩意有阿添的正行生意利润高吗？ 以前你叫我靓坤我不挑你，但是现在，你应该叫我李先生！ 杨添：没错，我是江湖大哥！同时，也是红星集团董事长，港岛杰出企业家，港岛知名慈善家！ 什么？有人敢抢我生意？ 坤哥，吹哨子摇旗！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc05d12246d67d7b60d2ab73822a32b84~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=bB4JGMSXF4op%2B8M%2FeVVx%2FWIkqGM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc05d12246d67d7b60d2ab73822a32b84~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=YOKmjTY%2BZ648t1pt8JhTITqmh98%3D",
           "url": "https://fanqienovel.com/page/7709541810493754393"
         },
         {
           "title": "四合院假工程师的我有AI搞发明",
           "author": "蟬一只",
-          "reads": "21.1万",
+          "reads": "20.7万",
           "intro": "26年一事无成的中年老登外卖员，被雷劈了，再次睁眼来到1959年，和一个同被雷劈中的归国高智商的超级学霸互换灵魂！好消息，这具身体刚年满18岁，坏消息，特么的是个身体柔弱的病秧子！ 更坏的消息，新身体的脑子被雷击清空了硬盘！ 他带着自己啥也不会的脑子入驻！ 不过也有好消息，他当时戴的AI智能眼镜，竟然融进他的脑子里，还被雷劈开了一个不大的空间。 坏消息是，AI眼镜没网络可联。 但还算好的消息是，AI有数据库可以收集数据！ 坏消息是单机版，得需要输入指令，AI负责推算，还需要消耗大量电能。这电能还只能是身体的生物电， 关键他这身体本就虚弱体质差。 最坏的消息，他竟然住进了95号大院这个禽兽窝！ 自此以后，伪学霸沈南竹为国家搞科学研发一次，就会大病一场，让高层担惊受怕一次，纷纷劝说让他多休息，他的每一次举动，都让高层高度重视！ 大院里的人招惹他，那就射他们家玻璃，没人敢惹他，心情不好也射他们家玻璃，心情好了，更得射他们家玻璃庆祝一下！明明知道就是他干的，可就是没有任何证据…… 自此95号大院每家每户，都会习惯性在家中常备多块玻璃，一个个整天顶着黑眼圈，流着大鼻涕，惹不起，真心惹不起啊……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3a34258c4b40a9615985ef4937d9f81c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=quQIglNS8oJOcu6tInyuF09PMQU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3a34258c4b40a9615985ef4937d9f81c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=n6Lqxt963YsTgcZmwc6%2FFlyAUoQ%3D",
           "url": "https://fanqienovel.com/page/7709531588064726041"
         },
         {
@@ -394,15 +332,15 @@
           "author": "不齐也行",
           "reads": "20.1万",
           "intro": "【斩神】+【神秘复苏】+【弥补遗憾】＋【轻松搞笑不发刀】 穿越到斩神世界，杨穗成了林七夜的精神病院病友，还觉醒了异能总部系统。 开局抽取【敲门诡的右臂】，只要吞噬神秘就能压制复苏，解锁各种灵异能力。 右手叩门，触发必死规则，将鬼面王化作一滩黑水； 展开猩红鬼域，颠倒时空，将古神教会困入无尽深渊； 睁开眉心鬼眼，红光叠加，将境外高天原诸神瞬间抹除！ 林七夜：“杨穗，你不是神明代理人吗？你神明呢？这满天飞舞的灵异是怎么回事？” 杨穗敲了敲自己的脑门，淡淡一笑：“emm...有没有一种可能，我其实是灵异的源头？”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5ca91cf014271da10da4c4e7004b8e10~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920165&x-signature=d8XUJqgRR14DrAcGHjOqMC3lZcc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5ca91cf014271da10da4c4e7004b8e10~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957107&x-signature=bFLDUwnMvuL4WhB38kPLIRQUjFU%3D",
           "url": "https://fanqienovel.com/page/7706082582458289176"
         },
         {
           "title": "名义：开局进步，我红的发紫！！",
           "author": "南山竹風",
-          "reads": "19.4万",
+          "reads": "19.5万",
           "intro": "新作品出炉，欢迎大家前往番茄小说阅读我的作品，希望大家能够喜欢，你们的关注是我写作的动力，我会努力讲好每个故事！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3f9e9fe06da5a0e1b5d4bd2d279e1d8f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=zKK6lOnUEorjq%2BJAiQVp%2F08z5BU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3f9e9fe06da5a0e1b5d4bd2d279e1d8f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=Z3VqqmuqmGVGGY9GWaac6mmCcT8%3D",
           "url": "https://fanqienovel.com/page/7641974967122283544"
         },
         {
@@ -410,15 +348,23 @@
           "author": "愚蠢的恐龙",
           "reads": "18.2万",
           "intro": "【综影世界，教父开局，血战太平洋，二战传奇，黄石农场，影子总统】 “我的生死兄弟有很多，有局长，有总统，也有你的上司，你确定要来查我吗？” 看着眼前一脸茫然的 FBI 调查员。 苏青露出一个淡然的笑容。 …… 穿越到教父世界的苏青，以为自己将会是柯里昂家的掌门人。 珍珠港事件爆发后，系统让他去参军。 这可是二战！ 随着系统奖励加深，加入海航的苏青在海里捞到过未来的总统。 在陆地上捡到过未来的将军。 在天上打下过零式战机， 跟着杜立特奇袭东京，轰炸日本本土。 他渐渐发现，当二战结束之后，他将成为美利坚最有权势的人之一。 蒙大拿州有他的牧场，内达华州有他的庄园，纽约是他的故乡，西海岸是他的地盘，好莱坞是他的游乐场。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o66cbfa1cbc4c3fee7925270493044be5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=h2I18InNmes6r8H7oYSRFzPebtM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o66cbfa1cbc4c3fee7925270493044be5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=AND8%2Bq5PNydgrbweJoqNi1s0Iio%3D",
           "url": "https://fanqienovel.com/page/7696839042192641048"
+        },
+        {
+          "title": "港综：收小弟就变强，我全员猛人",
+          "author": "花朵凛然绽放",
+          "reads": "18万",
+          "intro": "穿越港综，开局成为靓坤小弟，觉醒最强大哥系统。 收小弟就有奖励，小弟做事还有奖励！ 高晋打架，我变强！ 吉米赚钱，我暴富！ 小弟上位，我爆奖励！ 别人当大哥，天天担心小弟造反。 陆天明当大哥，天天嫌小弟不够争气！ “阿晋，打个东星五虎有什么好高兴的？” “吉米，才赚一个亿就想休息？” “阿祥，你什么时候给我混个龙头回来？” 从旺角四九仔，到洪兴龙头，再到只手遮天的香江大亨。 一路收小弟，一路爆奖励，一路人前显圣！ 有钱，有势，有美女，有兄弟！ 陆天明：“我小弟个个都是猛人，你拿什么跟我斗？” ……",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6596fad92bdcb621002ea49cf5be97b1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=usDJxnrU0IgZ2PfFseieszSWn3w%3D",
+          "url": "https://fanqienovel.com/page/7715048910170901529"
         },
         {
           "title": "四合院：送我下乡？众禽别想好过",
           "author": "湘鼎缘",
           "reads": "17.2万",
           "intro": "1968 年，京城四合院。 陆野一朝穿越，成为烈士遗孤。 可他还没站稳脚跟，就被易中海一伙人暗中上报，打算将他发配下乡，妄图霸占他父亲留下的工作名额与房产。 想让我独自去乡下吃苦？可以。 那贾家棒梗、阎解放、刘光天，便全部陪着我奔赴东北牛心屯！ 觉醒随身空间，活物存活即可扩充领地，收纳万物，繁育收集各类珍稀、濒危动植物。 汽笛长鸣，他与这群满腹算计的 “邻居” 登上同一列绿皮列车。 黑土地上开荒拓土，培育名贵药草，仓藏万物，一步步闯出属于自己的道路。 机缘巧合之下，四合院一众作奸犯科之人，竟也被发配到此地劳动改造。 昔日院里的冤家对头，再度狭路相逢。 后续纠葛冲突，就此拉开序幕！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o963afb2274f7b3430fd65296fc2098b4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=Exexu5frND7ZpAOIfJmhuGQ5Hzo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o963afb2274f7b3430fd65296fc2098b4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=2OYaVr6Ifd8%2F0wgr58hj8ES5pWc%3D",
           "url": "https://fanqienovel.com/page/7712503336733264921"
         },
         {
@@ -426,7 +372,7 @@
           "author": "写故事的小铁匠",
           "reads": "17万",
           "intro": "【分刚出正在涨】+【名义】+【花环】+【我主】+【影综】+【手搓】 穿越高中时期赵瑞龙，拾起了书本，埋头苦读。 这汉东，就真没有其他人什么事了。 二十年后。 沙瑞金如期空降汉东，拉拢钟家女婿侯亮平，准备收割摘桃。 赵瑞龙：汉东的发展，在诸位，在功臣，你不过是篡逆之辈！ 沙瑞金：尔等是想尝尝，吾反贪之剑是否锋利？ 赵瑞龙：吾剑也未尝不利！ 李达康：人，怎么可以有种到这种程度？ 高育良：他竟然比我还勇！ 田国富：我该监督谁？沙瑞金，还是赵瑞龙？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa08589726af0b93b409f46bf5a9f96bc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=%2F05%2B82owJgKOteUTeCrWaWuAN2s%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa08589726af0b93b409f46bf5a9f96bc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=qQ8jhr7evHaj5wRjZlIpeCgOmXM%3D",
           "url": "https://fanqienovel.com/page/7706540903548079166"
         },
         {
@@ -434,23 +380,15 @@
           "author": "爱吃猪腰子汤",
           "reads": "16.8万",
           "intro": "42岁的姜天寿在沙瑞金调任之前就空降吕州。 手握剧本与未来发展路径，在吕州搞得风生水起。 同时靠着老一辈打法，将沙瑞金、田国富等人气得七窍生烟......",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o49a193fd3cdd62a4a0b59a8a3df9e0ef~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=yEo9jMWuJMVO8GMNUlWoCUIncfw%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o49a193fd3cdd62a4a0b59a8a3df9e0ef~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=S294DjQ0IEhil4fTfjovlP9TNrE%3D",
           "url": "https://fanqienovel.com/page/7706220954472434712"
-        },
-        {
-          "title": "港综：收小弟就变强，我全员猛人",
-          "author": "花朵凛然绽放",
-          "reads": "18万",
-          "intro": "穿越港综，开局成为靓坤小弟，觉醒最强大哥系统。 收小弟就有奖励，小弟做事还有奖励！ 高晋打架，我变强！ 吉米赚钱，我暴富！ 小弟上位，我爆奖励！ 别人当大哥，天天担心小弟造反。 陆天明当大哥，天天嫌小弟不够争气！ “阿晋，打个东星五虎有什么好高兴的？” “吉米，才赚一个亿就想休息？” “阿祥，你什么时候给我混个龙头回来？” 从旺角四九仔，到洪兴龙头，再到只手遮天的香江大亨。 一路收小弟，一路爆奖励，一路人前显圣！ 有钱，有势，有美女，有兄弟！ 陆天明：“我小弟个个都是猛人，你拿什么跟我斗？” ……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6596fad92bdcb621002ea49cf5be97b1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=mbLLpTY8u2UIwE5jqHLD47qQgOI%3D",
-          "url": "https://fanqienovel.com/page/7715048910170901529"
         },
         {
           "title": "名义：只搞钱不站队，汉东全慌了",
           "author": "喵喵仙女教主",
           "reads": "15.1万",
           "intro": "【名义同人+清醒嘴替+全员拿捏+无脑爽绝缘+极限拱火】 嫌我是山村农家子弟，让我入赘钟家？ 周安十年前果断拒绝钟小艾，独自扎进一线。 十年后，汉东陷入转型阵痛与派系倾轧，周安临危受命空降。 这一回，汉东不再靠嘴皮子变，而是谁能把百姓饭碗端稳，谁能把GDP干上去，谁才配坐在这张桌子上……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4446f799e88e3c03658610e7bacd57f7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=tXPx%2BNYQI3xvJUi3nAwtteqp%2FrQ%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4446f799e88e3c03658610e7bacd57f7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=fUEw7T7GuaoLfyPuPM4hKsjJUa8%3D",
           "url": "https://fanqienovel.com/page/7715090441707719705"
         },
         {
@@ -458,7 +396,7 @@
           "author": "爱咋地咋滴吧",
           "reads": "14.8万",
           "intro": "1958年冬，林太常一睁眼，竟穿进了禽满四合院。 　　哥哥林太平横死，尸骨未寒，嫂子柳如烟正被易中海、刘海中、阎埠贵联手算计丧葬费，贾张氏薅头发搜身，傻柱一扁担把他这个“小叔子”当场放倒。 　　再睁眼，养老系统激活...... 　　多个家人多块宝，系统帮你来养老！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0d7fdecbda08fd50b814f16cfdc33525~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=1pCwaUb7ckidFVKVLoZf0mBOCW4%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0d7fdecbda08fd50b814f16cfdc33525~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=3AdIaoYEHF%2BRdAHGaM%2BHG4UqU1U%3D",
           "url": "https://fanqienovel.com/page/7709778638412975128"
         },
         {
@@ -466,7 +404,7 @@
           "author": "大派星",
           "reads": "14.4万",
           "intro": "【无女主，升级流，独狼】陈砚肉身穿越新星，落地黑户，啥都没有，唯一值钱的是身上的器官。 刚来三天就被人盯上器官堵在胡同，陈砚丝毫不慌，金手指...启动！ ...... 【无限背包】，放入背包的物品自动变为无限！ 连游戏机制【职业面板】和【诸天副本】也随之而来。 副本完全随机，但第二次进入后副本世界永久保留，随时穿越随时回归！ 第一个副本...笑傲江湖。 植入身份：福威镖局伙计，开局看着林少镖头杀了余人彦...为了在青城派手中活下来，陈砚为了活下去不得不做出选择...公开辟邪剑谱！ ...... 职业面板显示自身属性和经验条，可根据条件完成职业就职、进阶、融合。 【武者学徒】→【古武者】→多职业融合→【武道人仙】！！！！！... 【道士】、【杀手】、【忍者】.... 无限背包：无限栏位，并且放入背包的物品自动变为无限，物品太多？！提供置顶功能！！ 放入【金条（1）】→【金条（∞）】！ 放入【.....】 放入【九转金丹（1）】→【九转金丹（∞）】",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa60b37ff89e00ec184a228faac17e52b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=Zp3iZtZisDBxRbyJLBJ8OMJGuRA%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa60b37ff89e00ec184a228faac17e52b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=ggwPwL4ILKYWjoXT89%2FpLDsIYqs%3D",
           "url": "https://fanqienovel.com/page/7710209219454061593"
         },
         {
@@ -474,7 +412,7 @@
           "author": "我欲乘风归去08",
           "reads": "14.3万",
           "intro": "讲好一个故事，清清爽爽，让读者不糟心，我觉得有写头。 穿越四合院，成了傻柱的表弟。 他最初的心愿很简单：亲眼看一看开国大典。 谁料时代浪潮裹挟向前，从北平胡同，走向万里邦交。 京尘起于小院，前路奔赴万里。 看一个小院少年，走出独属于他的外交春秋。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc858043810012f938c3d72ae47873e6c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798920169&x-signature=yBx5awgzD3XzCFpviwFyRZKOC2U%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc858043810012f938c3d72ae47873e6c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798957110&x-signature=O3QTBD5bOrWWaZv3q9xF%2BlOtEZI%3D",
           "url": "https://fanqienovel.com/page/7708049822263036952"
         }
       ],
